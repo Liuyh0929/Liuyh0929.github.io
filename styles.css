@@ -219,6 +219,31 @@ h2 {
   margin: 0.8rem 0 0;
 }
 
+.news-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 1rem;
+}
+
+.news-list time {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.news-list a {
+  color: var(--accent);
+}
+
 .section-status {
   margin: 0.8rem 0 0;
   color: var(--muted);
