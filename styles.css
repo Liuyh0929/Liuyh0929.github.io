@@ -76,7 +76,8 @@ a {
 
 .site-name,
 .header-inner nav a,
-.notes-toggle {
+.notes-toggle,
+.language-toggle {
   display: flex;
   align-items: center;
   text-decoration: none;
@@ -110,14 +111,28 @@ body:not(:has(section:target)) nav a[href="#about"] {
   display: flex;
 }
 
-.notes-toggle {
-  gap: 0.4rem;
+.notes-toggle,
+.language-toggle {
   padding: 0;
   border: 0;
   background: transparent;
   color: inherit;
   font: inherit;
   cursor: pointer;
+}
+
+.notes-toggle {
+  gap: 0.4rem;
+}
+
+.language-toggle {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.language-toggle:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 .notes-toggle::after {
@@ -271,6 +286,7 @@ h2 {
 .note-directory h2 {
   padding-bottom: 0.5rem;
   font-size: 1.15rem;
+  overflow-wrap: anywhere;
 }
 
 .note-directory ul {
@@ -496,5 +512,12 @@ code {
 
   .note-directory {
     position: static;
+  }
+}
+
+@media (max-width: 25rem) {
+  .header-inner,
+  .header-inner nav {
+    gap: 0.65rem;
   }
 }

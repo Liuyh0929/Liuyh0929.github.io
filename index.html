@@ -1,82 +1,89 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="个人简介、荣誉与获奖、项目、实践经历、校园角色和学习笔记。">
-  <title>刘运鸿的个人主页</title>
+  <meta name="description" content="Yunhong Liu’s profile, honors, projects, experience, campus roles, and study notes." data-zh-content="个人简介、荣誉与获奖、项目、实践经历、校园角色和学习笔记。">
+  <title data-zh="刘运鸿的个人主页">Yunhong Liu’s Personal Website</title>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
+  <script src="language.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
+  <a class="skip-link" href="#main" data-zh="跳到正文">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-name" href="#main">个人主页</a>
-      <nav aria-label="主页导航">
-        <a href="#about">简介</a>
-        <a href="#projects">项目</a>
+      <a class="site-name" href="#main" data-zh="个人主页">Home</a>
+      <nav aria-label="Main navigation" data-zh-label="主页导航">
+        <a href="#about" data-zh="简介">About</a>
+        <a href="#projects" data-zh="项目">Projects</a>
         <div class="notes-dropdown">
-          <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-menu">学习笔记</button>
+          <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-menu" data-zh="学习笔记">Notes</button>
           <ul class="notes-menu" id="notes-menu" hidden>
             <!-- categories:start -->
-            <li><a href="notes/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html">理论力学</a></li>
-            <li><a href="notes/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html">线性代数</a></li>
+            <li><a href="notes/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html" data-language-link data-zh="理论力学">Theoretical Mechanics</a></li>
+            <li><a href="notes/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html" data-language-link data-zh="线性代数">Linear Algebra</a></li>
             <!-- categories:end -->
           </ul>
         </div>
+        <button class="language-toggle" type="button" aria-label="Switch to Chinese">CN</button>
       </nav>
     </div>
   </header>
 
   <main class="layout" id="main">
-    <aside class="profile" aria-label="个人资料">
-      <img class="portrait" src="images/avatar.jpg" alt="刘运鸿的头像">
+    <aside class="profile" aria-label="Profile" data-zh-label="个人资料">
+      <img class="portrait" src="images/avatar.jpg" alt="Portrait of Yunhong Liu" data-zh-alt="刘运鸿的头像">
       <div class="profile-text">
-        <h1>刘运鸿</h1>
-        <p class="profile-description">清华大学致理书院<br>物理方向本科生</p>
+        <h1 data-zh="刘运鸿">Yunhong Liu</h1>
+        <p class="profile-description" data-locale="en">Zhili College, Tsinghua University<br>Undergraduate in Physics</p>
+        <p class="profile-description" data-locale="zh" hidden>清华大学致理书院<br>物理方向本科生</p>
       </div>
     </aside>
 
     <div class="content">
       <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">个人简介</h2>
-        <p class="intro">我是刘运鸿，来自江西吉安，目前是清华大学致理书院物理方向的本科生。<br>
+        <h2 id="about-title" data-zh="个人简介">About Me</h2>
+        <p class="intro" data-locale="en">I’m Yunhong Liu from Ji’an, Jiangxi. I’m an undergraduate studying physics at Zhili College, Tsinghua University.<br>
+        Welcome to my site! I’ll share study notes, projects, and practical experience here. So far, it’s just the notes :)<br>
+        Currently studying: Advanced Calculus, Linear Algebra, C++ Programming, and Quantum Mechanics<br>
+        Interests: Quantum Information, Quantum Computing, and Embodied AI</p>
+        <p class="intro" data-locale="zh" hidden>我是刘运鸿，来自江西吉安，目前是清华大学致理书院物理方向的本科生。<br>
         欢迎来到我的小站。我会在这里分享我的学习笔记、项目、实践经历等（目前只有学习笔记haha）<br>
         正在学习：高等微积分、线性代数、C++程序设计、量子力学<br>
         感兴趣的：量子信息/量子计算、具身智能</p>
       </section>
 
       <section id="news" aria-labelledby="news-title">
-        <h2 id="news-title">新闻</h2>
+        <h2 id="news-title" data-zh="新闻">News</h2>
         <!-- news:start -->
         <ul class="news-list">
-          <li><time datetime="2026-12-10T15:49:46.719Z">2026年12月10日</time><span>新增了笔记<a href="notes/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8D%A2%E7%91%9F%E7%A6%8F%E6%95%A3%E5%B0%84.html">《卢瑟福散射》</a></span></li>
-          <li><time datetime="2026-12-10T15:41:03.435Z">2026年12月10日</time><span>修改了笔记<a href="notes/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html">《几何与点积、叉积、行列式》</a></span></li>
+          <li><time datetime="2026-12-10T15:49:46.719Z" data-zh="2026年12月10日">Dec 10, 2026</time><span><span data-zh="新增了笔记">Added</span> <a href="notes/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8D%A2%E7%91%9F%E7%A6%8F%E6%95%A3%E5%B0%84.html" data-language-link lang="zh-Hans">卢瑟福散射</a></span></li>
+          <li><time datetime="2026-12-10T15:41:03.435Z" data-zh="2026年12月10日">Dec 10, 2026</time><span><span data-zh="修改了笔记">Updated</span> <a href="notes/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html" data-language-link lang="zh-Hans">几何与点积、叉积、行列式</a></span></li>
         </ul>
         <!-- news:end -->
       </section>
 
       <section id="awards" aria-labelledby="awards-title">
-        <h2 id="awards-title">荣誉 &amp; 获奖</h2>
+        <h2 id="awards-title" data-zh="荣誉 &amp; 获奖">Honors &amp; Awards</h2>
         <ul class="awards-list">
-          <li>第18届全国大学生数学竞赛初赛北京赛区一等奖</li>
+          <li data-zh="第18届全国大学生数学竞赛初赛北京赛区一等奖">First Prize, Beijing Regional Preliminary Round, 18th National Undergraduate Mathematics Competition</li>
         </ul>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">项目</h2>
-        <p class="section-status">即将到来</p>
+        <h2 id="projects-title" data-zh="项目">Projects</h2>
+        <p class="section-status" data-zh="即将到来">Coming soon</p>
       </section>
 
       <section id="practice" aria-labelledby="practice-title">
-        <h2 id="practice-title">实践经历</h2>
-        <p class="section-status">即将到来</p>
+        <h2 id="practice-title" data-zh="实践经历">Practical Experience</h2>
+        <p class="section-status" data-zh="即将到来">Coming soon</p>
       </section>
 
       <section id="campus-roles" aria-labelledby="campus-roles-title">
-        <h2 id="campus-roles-title">校园角色</h2>
-        <p class="section-status">即将到来</p>
+        <h2 id="campus-roles-title" data-zh="校园角色">Campus Roles</h2>
+        <p class="section-status" data-zh="即将到来">Coming soon</p>
       </section>
 
     </div>
