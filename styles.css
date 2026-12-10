@@ -1,0 +1,475 @@
+:root {
+  color-scheme: light;
+  --ink: #242322;
+  --body: #3e3c39;
+  --muted: #635e58;
+  --accent: #3b574a;
+  --rule: #e7e5e0;
+  --paper: #fff;
+  --page-width: 62rem;
+  --gutter: clamp(1.25rem, 5vw, 3.75rem);
+  --serif: "Noto Serif CJK SC", "Songti SC", STSong, SimSun, serif;
+  --sans: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--body);
+  font: 1rem/1.85 var(--sans);
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 2;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  background: var(--paper);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.header-inner,
+.layout,
+.site-footer {
+  width: min(var(--page-width), 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+
+.header-inner {
+  display: flex;
+  min-height: 3.65rem;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.site-name,
+.header-inner nav a,
+.notes-toggle {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-name {
+  color: var(--ink);
+  font-weight: 680;
+}
+
+.header-inner nav {
+  display: flex;
+  gap: clamp(0.8rem, 3vw, 2rem);
+  font-size: 0.875rem;
+}
+
+.header-inner nav a:hover,
+.site-name:hover,
+.notes-toggle:hover,
+.notes-toggle[aria-expanded="true"],
+body:has(#about:target) nav a[href="#about"],
+body:has(#projects:target) nav a[href="#projects"],
+body:not(:has(section:target)) nav a[href="#about"] {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.notes-dropdown {
+  position: relative;
+  display: flex;
+}
+
+.notes-toggle {
+  gap: 0.4rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.notes-toggle::after {
+  content: "";
+  width: 0.32rem;
+  height: 0.32rem;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  transform: translateY(-0.12rem) rotate(45deg);
+}
+
+.notes-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 8.5rem;
+  margin: 0;
+  padding: 0.3rem;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  list-style: none;
+}
+
+.notes-menu a,
+.notes-menu-current {
+  padding: 0.35rem 0.65rem;
+}
+
+.notes-menu-current {
+  display: block;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  white-space: nowrap;
+}
+
+.notes-menu a:hover,
+.notes-menu a:focus-visible {
+  background: #f8f7f4;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  padding-block: clamp(2.75rem, 6vw, 4.8rem) 3.75rem;
+}
+
+.profile {
+  position: sticky;
+  top: 5.55rem;
+  align-self: start;
+}
+
+.portrait {
+  display: block;
+  width: 7.4rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h1,
+h2 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.profile h1 {
+  margin-top: 1.05rem;
+  font-size: clamp(1.6rem, 3vw, 2.05rem);
+}
+
+.profile-description {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.content {
+  min-width: 0;
+}
+
+section + section {
+  margin-top: clamp(2.25rem, 5vw, 3.35rem);
+}
+
+h2 {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+.intro {
+  max-width: 40rem;
+  margin: 0.8rem 0 0;
+}
+
+.section-status {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+}
+
+.awards-list {
+  margin: 0.8rem 0 0;
+  padding-inline-start: 1.25em;
+}
+
+.awards-list li + li {
+  margin-top: 0.3rem;
+}
+
+.awards-list li::marker {
+  color: var(--muted);
+}
+
+.note-directory {
+  position: sticky;
+  top: 5.5rem;
+  align-self: start;
+}
+
+.note-directory h2 {
+  padding-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.note-directory ul {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note-directory a {
+  display: block;
+  padding: 0.32rem 0.55rem;
+  border-inline-start: 2px solid transparent;
+  font-size: 0.875rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.note-directory a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.note-directory a[aria-current="page"] {
+  border-inline-start-color: var(--accent);
+  background: #f8f7f4;
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.note-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  overflow: hidden;
+  list-style: none;
+  color: #77736d;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.note-metadata li {
+  position: relative;
+}
+
+.note-metadata li + li::before {
+  content: "·";
+  position: absolute;
+  left: -0.5rem;
+  transform: translateX(-50%);
+}
+
+.note-page {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  width: min(var(--page-width), 100% - 2 * var(--gutter));
+  margin-inline: auto;
+  padding-block: clamp(2rem, 6vw, 4.5rem) 3.75rem;
+}
+
+.note-page article {
+  min-width: 0;
+}
+
+.reading-progress {
+  --unread: 100%;
+  position: fixed;
+  z-index: 1;
+  right: max(0.8rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  width: 3.25rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--rule) 0 var(--unread), var(--accent) var(--unread) 100%);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.reading-progress span {
+  position: absolute;
+  inset: 3px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+@media (max-width: 75rem) {
+  .note-reader .header-inner {
+    padding-inline-end: 3.35rem;
+  }
+
+  .reading-progress {
+    top: 0.4rem;
+    right: var(--gutter);
+    bottom: auto;
+    width: 2.8rem;
+  }
+}
+
+.note-header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.note-header h1 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 clamp(1.75rem, 4vw, 2.5rem)/1.4 var(--serif);
+}
+
+.note-body {
+  overflow-wrap: anywhere;
+}
+
+.note-body h2 {
+  margin-top: 1.75rem;
+  font-size: 1.4rem;
+}
+
+.note-body img {
+  max-width: 100%;
+  height: auto;
+}
+
+.note-body blockquote {
+  margin-inline: 0;
+  padding-inline-start: 0.9rem;
+  border-inline-start: 2px solid var(--rule);
+  color: var(--muted);
+}
+
+.note-body pre,
+.note-body .katex-display {
+  max-width: 100%;
+  padding-block: 0.35rem;
+  overflow-x: auto;
+  overflow-wrap: normal;
+}
+
+.note-body pre {
+  padding-inline: 0.8rem;
+  background: #f8f7f4;
+}
+
+.note-body .katex-display {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+@media (hover: hover) {
+  .note-body .katex-display:hover {
+    scrollbar-color: #918b83 transparent;
+  }
+}
+
+.note-body .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
+}
+
+.note-body table {
+  border-collapse: collapse;
+}
+
+.note-body th,
+.note-body td {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--rule);
+}
+
+code {
+  color: var(--ink);
+  font-size: 0.93em;
+}
+
+.site-footer {
+  padding-block: 0.9rem 1.75rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 44rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding-block: 1.9rem 2.75rem;
+  }
+
+  .profile {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .portrait {
+    flex: 0 0 auto;
+    width: clamp(4.25rem, 18vw, 5.5rem);
+  }
+
+  .profile h1 {
+    margin-top: 0;
+  }
+
+  .profile-description {
+    margin-top: 0.2rem;
+  }
+  .note-page {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .note-directory {
+    position: static;
+  }
+}

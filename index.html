@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人简介、荣誉与获奖、项目、实践经历、校园角色和学习笔记。">
+  <title>刘运鸿的个人主页</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="#main">个人主页</a>
+      <nav aria-label="主页导航">
+        <a href="#about">简介</a>
+        <a href="#projects">项目</a>
+        <div class="notes-dropdown">
+          <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-menu">学习笔记</button>
+          <ul class="notes-menu" id="notes-menu" hidden>
+            <!-- categories:start -->
+            <li><a href="notes/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html">理论力学</a></li>
+            <li><a href="notes/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html">线性代数</a></li>
+            <!-- categories:end -->
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout" id="main">
+    <aside class="profile" aria-label="个人资料">
+      <img class="portrait" src="images/avatar.jpg" alt="刘运鸿的头像">
+      <div class="profile-text">
+        <h1>刘运鸿</h1>
+        <p class="profile-description">清华大学致理书院<br>物理方向本科生</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">个人简介</h2>
+        <p class="intro">我是刘运鸿，来自江西吉安，目前是清华大学致理书院物理方向的本科生。<br>
+        欢迎来到我的小站。我会在这里分享我的学习笔记、项目、实践经历等（目前只有学习笔记haha）<br>
+        正在学习：高等微积分、线性代数、C++程序设计、量子力学<br>
+        感兴趣的：量子信息/量子计算、具身智能</p>
+      </section>
+
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">荣誉 &amp; 获奖</h2>
+        <ul class="awards-list">
+          <li>第18届全国大学生数学竞赛初赛北京赛区一等奖</li>
+        </ul>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">项目</h2>
+        <p class="section-status">即将到来</p>
+      </section>
+
+      <section id="practice" aria-labelledby="practice-title">
+        <h2 id="practice-title">实践经历</h2>
+        <p class="section-status">即将到来</p>
+      </section>
+
+      <section id="campus-roles" aria-labelledby="campus-roles-title">
+        <h2 id="campus-roles-title">校园角色</h2>
+        <p class="section-status">即将到来</p>
+      </section>
+
+    </div>
+  </main>
+
+</body>
+</html>
