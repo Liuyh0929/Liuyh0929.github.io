@@ -27,9 +27,16 @@
         <button class="language-toggle" type="button" aria-label="Switch to Chinese">CN</button>
       </nav>
     </div>
+    <div class="mobile-reader-nav">
+      <div class="mobile-reader-actions">
+        <button type="button" aria-expanded="false" aria-controls="note-directory" data-zh="本栏笔记">Note list</button>
+        <button type="button" aria-expanded="false" aria-controls="article-toc" data-zh="文章目录">On this page</button>
+      </div>
+      <div class="mobile-reader-panels"></div>
+    </div>
   </header>
-  <main class="note-page" id="main">
-    <nav class="note-directory" aria-label="Theoretical Mechanics notes" data-zh-label="理论力学笔记目录">
+  <main class="note-page has-article-toc" id="main">
+    <nav class="note-directory" id="note-directory" aria-label="Theoretical Mechanics notes" data-zh-label="理论力学笔记目录">
       <h2 data-zh="理论力学">Theoretical Mechanics</h2>
       <ul>
         <li><a href="%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html" data-language-link lang="zh-Hans" aria-current="page">变分法与最小作用量原理</a></li>
@@ -42,10 +49,10 @@
     </nav>
     <article>
       <header class="note-header">
-        <h1 lang="zh-Hans">变分法与最小作用量原理</h1>
+        <h1 id="article-title" lang="zh-Hans">变分法与最小作用量原理</h1>
         <ul class="note-metadata">
           <li><span data-zh="最早发布于">First published</span> <time datetime="2026-12-10T14:56:46.048Z" data-zh="2026年12月10日 22时56分">Dec 10, 2026 at 22:56</time></li>
-          <li><span data-zh="最后修改于">Last updated</span> <time datetime="2026-12-10T14:56:46.048Z" data-zh="2026年12月10日 22时56分">Dec 10, 2026 at 22:56</time></li>
+          <li><span data-zh="最后修改于">Last updated</span> <time datetime="2026-12-11T02:39:20.636Z" data-zh="2026年12月11日 10时39分">Dec 11, 2026 at 10:39</time></li>
           <li data-zh="全文共 152 词">152 words</li>
         </ul>
       </header>
@@ -66,6 +73,12 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z"></path></svg></span>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><menclose notation="box"><mstyle scriptlevel="0" displaystyle="false"><mstyle scriptlevel="0" displaystyle="false"><mstyle scriptlevel="0" displaystyle="true"><mrow><mfrac><mrow><mi mathvariant="normal">∂</mi><mi>L</mi></mrow><mrow><mi mathvariant="normal">∂</mi><mi>q</mi></mrow></mfrac><mo>−</mo><mfrac><mi mathvariant="normal">d</mi><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac><mfrac><mrow><mi mathvariant="normal">∂</mi><mi>L</mi></mrow><mrow><mi mathvariant="normal">∂</mi><mover accent="true"><mi>q</mi><mo>˙</mo></mover></mrow></mfrac><mo>=</mo><mn>0</mn></mrow></mstyle></mstyle></mstyle></menclose></mrow><annotation encoding="application/x-tex">\boxed{\frac{\partial L}{\partial q}-\frac{\mathrm d}{\mathrm d t}\frac{\partial L}{\partial \dot{q}}=0}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.9319em;vertical-align:-1.2204em;"></span><span class="mord"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.7114em;"><span style="top:-4.9319em;"><span class="pstrut" style="height:4.9319em;"></span><span class="boxpad"><span class="mord"><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="mord mathnormal">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathrm">d</span><span class="mord mathnormal">t</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathrm">d</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord" style="margin-right:0.0556em;">∂</span><span class="mord mathnormal">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span></span></span></span></span><span style="top:-3.7114em;"><span class="pstrut" style="height:4.9319em;"></span><span class="stretchy fbox" style="height:2.9319em;border-style:solid;border-width:0.04em;"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2204em;"><span></span></span></span></span></span></span></span></span></span>
       </div>
     </article>
+    <nav class="article-toc" id="article-toc" aria-labelledby="article-toc-title">
+      <h2 id="article-toc-title" data-zh="文章目录">On this page</h2>
+      <ul>
+        <li><a href="#article-title" data-zh="文章开头">Article start</a></li>
+      </ul>
+    </nav>
   </main>
   <div class="reading-progress" role="progressbar" aria-label="Reading progress" data-zh-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden>
     <span aria-hidden="true">0%</span>
