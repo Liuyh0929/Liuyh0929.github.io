@@ -296,13 +296,15 @@ h2 {
 }
 
 .note-directory ul,
+.mobile-note-directory ul,
 .article-toc ul {
   margin: 0.5rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.note-directory a {
+.note-directory a,
+.mobile-note-directory a {
   display: block;
   padding: 0.32rem 0.55rem;
   border-inline-start: 2px solid transparent;
@@ -312,12 +314,14 @@ h2 {
 }
 
 .note-directory a:hover,
+.mobile-note-directory a:hover,
 .article-toc a:hover {
   color: var(--accent);
   text-decoration: underline;
 }
 
 .note-directory a[aria-current="page"],
+.mobile-note-directory a[aria-current="page"],
 .article-toc a[aria-current="location"] {
   border-inline-start-color: var(--accent);
   background: #f8f7f4;
@@ -366,7 +370,8 @@ h2 {
   display: none;
 }
 
-.mobile-reader-nav {
+.mobile-reader-nav,
+.mobile-note-directory {
   display: none;
 }
 
@@ -389,7 +394,20 @@ h2 {
   .note-page.has-article-toc {
     width: min(81rem, 100% - 2 * var(--gutter));
     grid-template-columns: 11rem minmax(0, 1fr) 12rem;
+    grid-template-areas: "notes article contents";
     gap: clamp(1.5rem, 3vw, 3.25rem);
+  }
+
+  .has-article-toc > .note-directory {
+    grid-area: notes;
+  }
+
+  .has-article-toc > article {
+    grid-area: article;
+  }
+
+  .has-article-toc > .article-toc {
+    grid-area: contents;
   }
 
   .article-toc {
@@ -598,7 +616,7 @@ code {
     display: block;
   }
 
-  .mobile-reader-panels .note-directory {
+  .mobile-reader-panels .mobile-note-directory {
     inset-inline-start: var(--gutter);
   }
 
@@ -610,12 +628,12 @@ code {
     padding-block: 0.55rem;
   }
 
-  .mobile-reader-panels .note-directory details + details {
+  .mobile-reader-panels .mobile-note-directory details + details {
     margin-top: 0.35rem;
     border-top: 1px solid var(--rule);
   }
 
-  .mobile-reader-panels .note-directory summary {
+  .mobile-reader-panels .mobile-note-directory summary {
     display: flex;
     min-height: 2.75rem;
     align-items: center;
@@ -627,11 +645,11 @@ code {
     cursor: pointer;
   }
 
-  .mobile-reader-panels .note-directory summary::-webkit-details-marker {
+  .mobile-reader-panels .mobile-note-directory summary::-webkit-details-marker {
     display: none;
   }
 
-  .mobile-reader-panels .note-directory summary::after {
+  .mobile-reader-panels .mobile-note-directory summary::after {
     content: "";
     flex: 0 0 0.35rem;
     height: 0.35rem;
@@ -641,11 +659,11 @@ code {
     transform: translateY(-0.12rem) rotate(45deg);
   }
 
-  .mobile-reader-panels .note-directory details[open] summary::after {
+  .mobile-reader-panels .mobile-note-directory details[open] summary::after {
     transform: translateY(0.08rem) rotate(225deg);
   }
 
-  .mobile-reader-panels .note-directory ul {
+  .mobile-reader-panels .mobile-note-directory ul {
     margin-top: 0;
   }
 
