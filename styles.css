@@ -143,6 +143,7 @@ a {
 
 .notes-menu {
   position: absolute;
+  z-index: 2;
   top: 100%;
   right: 0;
   min-width: 8.5rem;
@@ -607,6 +608,49 @@ code {
 
   .mobile-reader-panels nav a {
     padding-block: 0.55rem;
+  }
+
+  .mobile-reader-panels .note-directory details + details {
+    margin-top: 0.35rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .mobile-reader-panels .note-directory summary {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    list-style: none;
+    color: var(--ink);
+    font-weight: 650;
+    cursor: pointer;
+  }
+
+  .mobile-reader-panels .note-directory summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-reader-panels .note-directory summary::after {
+    content: "";
+    flex: 0 0 0.35rem;
+    height: 0.35rem;
+    margin-inline-end: 0.2rem;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: translateY(-0.12rem) rotate(45deg);
+  }
+
+  .mobile-reader-panels .note-directory details[open] summary::after {
+    transform: translateY(0.08rem) rotate(225deg);
+  }
+
+  .mobile-reader-panels .note-directory ul {
+    margin-top: 0;
+  }
+
+  .note-page.has-article-toc > .note-directory {
+    display: none;
   }
 
   .note-page {

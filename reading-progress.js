@@ -2,7 +2,6 @@ const article = document.querySelector('.note-reader article');
 const progress = document.querySelector('.reading-progress');
 const progressText = progress.querySelector('span');
 const articleToc = document.querySelector('.article-toc');
-const noteDirectory = document.querySelector('.note-directory');
 const mobileReaderNav = document.querySelector('.mobile-reader-nav');
 const mobileReaderPanels = mobileReaderNav?.querySelector('.mobile-reader-panels');
 const readerMenuButtons = [...(mobileReaderNav?.querySelectorAll('button[aria-controls]') ?? [])];
@@ -49,9 +48,8 @@ function arrangeReaderNavigation() {
   if (!mobileReaderPanels) return;
   setReaderPanel(null);
   if (compactReader.matches) {
-    mobileReaderPanels.append(noteDirectory, articleToc);
+    mobileReaderPanels.append(articleToc);
   } else {
-    article.before(noteDirectory);
     article.after(articleToc);
   }
   scheduleUpdate();
