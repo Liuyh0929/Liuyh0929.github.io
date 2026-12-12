@@ -714,3 +714,23 @@ code {
     gap: 0.65rem;
   }
 }
+
+.blog-archive {
+  max-width: 46rem;
+  margin: clamp(2rem, 7vw, 5rem) auto;
+  padding: 0 var(--gutter);
+}
+.blog-archive h1 { font: 600 2rem var(--serif); }
+.blog-archive ol { padding: 0; }
+.blog-archive li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem 2rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--rule);
+}
+.blog-archive time, .blog-archive p { color: var(--muted); }
+.blog-archive time { width: 9rem; font-size: .9rem; }
+.blog-archive a { flex: 1 1 16rem; overflow-wrap: anywhere; font: 600 1.15rem/1.6 var(--serif); }
+.header-inner nav > a[aria-current] { box-shadow: inset 0 -2px var(--accent); }
