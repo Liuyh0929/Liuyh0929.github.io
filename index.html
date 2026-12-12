@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yunhong Liu’s profile, education, honors, projects, experience, campus roles, and study notes." data-zh-content="个人简介、教育经历、荣誉与获奖、项目、实践经历、校园角色和学习笔记。">
   <title data-zh="刘运鸿的个人主页">Yunhong Liu’s Personal Website</title>
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
   <script src="language.js" defer></script>
@@ -44,17 +45,30 @@
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title" data-zh="个人简介">About Me</h2>
         <p class="intro" data-locale="en">I’m Yunhong Liu from Ji’an, Jiangxi. I’m an undergraduate studying physics at Zhili College, Tsinghua University.<br>
-        Welcome to my site! I’ll share study notes, blog posts, projects, and practical experience here.<br>
-        Currently studying: Advanced Calculus, Linear Algebra, C++ Programming, and Quantum Mechanics<br>
-        Interests: Quantum Information, Quantum Computing, and Embodied AI<br>
-      Email: liuyh26@mails.tsinghua.edu.cn<br>
-    WeChat: lyh13979638015</p>
+        Welcome to my site! I’ll share study notes, blog posts, projects, and practical experience here.</p>
         <p class="intro" data-locale="zh" hidden>我是刘运鸿，来自江西吉安，目前是清华大学致理书院物理方向的本科生。<br>
-        欢迎来到我的小站。我会在这里分享我的学习笔记、博客、项目、实践经历等。<br>
-        正在学习：高等微积分、线性代数、C++程序设计、量子力学<br>
-        感兴趣的：量子信息/量子计算、具身智能<br>
-      电子邮箱：liuyh26@mails.tsinghua.edu.cn<br>
-    微信：lyh13979638015</p>
+        欢迎来到我的小站。我会在这里分享我的学习笔记、博客、项目、实践经历等。</p>
+        <div class="contacts">
+          <a href="mailto:liuyh26@mails.tsinghua.edu.cn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+            liuyh26@mails.tsinghua.edu.cn
+          </a>
+          <button type="button" id="copy-wechat" aria-label="Copy WeChat ID" data-zh-label="复制微信号">
+            <span data-zh="微信">WeChat</span> <span id="wechat-id">lyh13979638015</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg>
+          </button>
+          <span role="status" id="copy-status"></span>
+        </div>
+      </section>
+
+      <section id="currently" aria-labelledby="currently-title">
+        <h2 id="currently-title" data-zh="近况">Currently</h2>
+        <dl class="currently">
+          <dt data-zh="正在学习">Studying</dt>
+          <dd data-zh="高等微积分、线性代数、C++ 程序设计、量子力学">Advanced Calculus, Linear Algebra, C++ Programming, and Quantum Mechanics</dd>
+          <dt data-zh="感兴趣的">Interests</dt>
+          <dd data-zh="量子信息、量子计算、具身智能">Quantum Information, Quantum Computing, and Embodied AI</dd>
+        </dl>
       </section>
 
       <section id="education" aria-labelledby="education-title">
@@ -83,9 +97,9 @@
 
       <section id="awards" aria-labelledby="awards-title">
         <h2 id="awards-title" data-zh="荣誉 &amp; 获奖">Honors &amp; Awards</h2>
-        <ul class="awards-list">
-          <li data-zh="第18届全国大学生数学竞赛初赛北京赛区一等奖">First Prize in the 18th Chinese Mathematics Competitions (18th CMC), Beijing Regional Preliminary Round</li>
-          <li data-zh="第42届全国中学生物理竞赛决赛一等奖/金牌">First Prize(Gold Medal) in the Finals of the 42nd Chinese Physics Olympiad (42nd CPhO)</li>
+        <ul class="news-list">
+          <li><time datetime="2026-12" data-zh="2026年12月">Dec 2026</time><span data-zh="第18届全国大学生数学竞赛初赛北京赛区一等奖">First Prize in the 18th Chinese Mathematics Competitions (18th CMC), Beijing Regional Preliminary Round</span></li>
+          <li><time datetime="2025-10" data-zh="2025年10月">Oct 2025</time><span data-zh="第42届全国中学生物理竞赛决赛一等奖/金牌">First Prize(Gold Medal) in the Finals of the 42nd Chinese Physics Olympiad (42nd CPhO)</span></li>
         </ul>
       </section>
 
