@@ -4,25 +4,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-zh="拉格朗日函数 · 理论力学">拉格朗日函数 · Theoretical Mechanics</title>
+  <title data-zh="拉格朗日函数 · 经典力学">拉格朗日函数 · Classical Mechanics</title>
   <link rel="stylesheet" href="../../vendor/katex/katex.min.css">
-  <script src="../../theme.js"></script>
+  <script src="../../theme.js?v=108a88911c88"></script>
   <link rel="stylesheet" href="../../styles.css?v=09b13b817fa8">
-  <script src="../../navigation.js" defer></script>
-  <script src="../../language.js" defer></script>
+  <script src="../../navigation.js?v=bad2840cc35e" defer></script>
+  <script src="../../language.js?v=be8133170949" defer></script>
   <script src="../../reading-progress.js?v=429aec0043ad" defer></script>
 </head>
 <body class="note-reader">
   <a class="skip-link" href="#main" data-zh="跳到正文">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-name" href="../../index.html" data-language-link data-zh="个人主页">Home</a>
+      <a class="site-name" href="../../index.html" data-language-link data-zh="主页">Home</a>
       <nav aria-label="Main navigation" data-zh-label="网站导航">
         <div class="notes-dropdown">
-          <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-menu" data-zh="学习笔记">Notes</button>
+          <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-menu" data-zh="笔记">Notes</button>
           <ul class="notes-menu" id="notes-menu" hidden>
-            <li><span class="notes-menu-current" aria-current="true" data-zh="理论力学">Theoretical Mechanics</span></li>
+            <li><span class="notes-menu-current" aria-current="true" data-zh="经典力学">Classical Mechanics</span></li>
             <li><a href="../%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html" data-language-link data-zh="线性代数">Linear Algebra</a></li>
+            <li><a href="../%E9%AB%98%E7%AD%89%E5%BE%AE%E7%A7%AF%E5%88%86/%E6%80%9D%E8%80%83%E9%A2%98%E5%85%B6%E4%B8%80.html" data-language-link data-zh="高等微积分">Advanced Calculus</a></li>
           </ul>
         </div>
         <a href="../../blog.html" data-language-link data-zh="博客">Blog</a>
@@ -37,7 +38,7 @@
       <div class="mobile-reader-panels">
         <nav class="mobile-note-directory" id="note-directory" aria-label="Note list" data-zh-label="笔记列表">
           <details open>
-            <summary data-zh="理论力学">Theoretical Mechanics</summary>
+            <summary data-zh="经典力学">Classical Mechanics</summary>
             <ul>
               <li><a href="../%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html" data-language-link lang="zh-Hans">变分法与最小作用量原理</a></li>
               <li><a href="../%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E6%8B%89%E6%A0%BC%E6%9C%97%E6%97%A5%E5%87%BD%E6%95%B0.html" data-language-link lang="zh-Hans" aria-current="page">拉格朗日函数</a></li>
@@ -53,13 +54,19 @@
               <li><a href="../%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%87%A0%E4%BD%95%E4%B8%8E%E7%82%B9%E7%A7%AF%E3%80%81%E5%8F%89%E7%A7%AF%E3%80%81%E8%A1%8C%E5%88%97%E5%BC%8F.html" data-language-link lang="zh-Hans">几何与点积、叉积、行列式</a></li>
             </ul>
           </details>
+          <details>
+            <summary data-zh="高等微积分">Advanced Calculus</summary>
+            <ul>
+              <li><a href="../%E9%AB%98%E7%AD%89%E5%BE%AE%E7%A7%AF%E5%88%86/%E6%80%9D%E8%80%83%E9%A2%98%E5%85%B6%E4%B8%80.html" data-language-link lang="zh-Hans">思考题其一</a></li>
+            </ul>
+          </details>
         </nav>
       </div>
     </div>
   </header>
   <main class="note-page has-article-toc" id="main">
-    <nav class="note-directory" aria-label="Theoretical Mechanics directory" data-zh-label="理论力学目录">
-      <h2 data-zh="理论力学">Theoretical Mechanics</h2>
+    <nav class="note-directory" aria-label="Classical Mechanics directory" data-zh-label="经典力学目录">
+      <h2 data-zh="经典力学">Classical Mechanics</h2>
       <ul>
         <li><a href="%E5%8F%98%E5%88%86%E6%B3%95%E4%B8%8E%E6%9C%80%E5%B0%8F%E4%BD%9C%E7%94%A8%E9%87%8F%E5%8E%9F%E7%90%86.html" data-language-link lang="zh-Hans">变分法与最小作用量原理</a></li>
         <li><a href="%E6%8B%89%E6%A0%BC%E6%9C%97%E6%97%A5%E5%87%BD%E6%95%B0.html" data-language-link lang="zh-Hans" aria-current="page">拉格朗日函数</a></li>
