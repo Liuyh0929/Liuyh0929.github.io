@@ -1,5 +1,4 @@
-const languageToggle = document.querySelector('.language-toggle');
-const languageStorageKey = 'homepage-language';
+const languageButtons = document.querySelectorAll('.language-toggle button');
 const languageTexts = [...document.querySelectorAll('[data-zh]')].map(element => ({
   element,
   english: element.textContent,
@@ -15,14 +14,6 @@ const languageAttributes = [
     element, attribute, english: element.getAttribute(attribute), chinese: element.getAttribute(translation),
   }))
 );
-
-function savedLanguage() {
-  try {
-    return localStorage.getItem(languageStorageKey);
-  } catch {
-    return null;
-  }
-}
 
 function applyLanguage(language) {
   const chinese = language === 'zh';
@@ -41,33 +32,31 @@ function applyLanguage(language) {
     url.searchParams.set('lang', language);
     link.href = url.href;
   }
-  languageToggle.textContent = chinese ? 'EN' : 'CN';
-  languageToggle.setAttribute('aria-label', chinese ? '切换到英文' : 'Switch to Chinese');
+  for (const button of languageButtons) {
+    button.setAttribute('aria-pressed', String(button.lang === document.documentElement.lang));
+  }
 }
 
 function restoreLanguage() {
   const query = new URLSearchParams(window.location.search).get('lang');
-  const preference = query === 'en' || query === 'zh' ? query : savedLanguage();
-  applyLanguage(preference === 'zh' ? 'zh' : 'en');
+  applyLanguage(query === 'zh' ? 'zh' : 'en');
 }
 
-languageToggle.addEventListener('click', () => {
-  const language = document.documentElement.lang === 'en' ? 'zh' : 'en';
-  const url = new URL(window.location.href);
-  url.searchParams.set('lang', language);
-  try {
-    localStorage.setItem(languageStorageKey, language);
-  } catch {
-    // Internal links still carry the language when browser storage is unavailable.
-  }
-  try {
-    history.replaceState(null, '', url);
-  } catch {
-    window.location.replace(url);
-    return;
-  }
-  applyLanguage(language);
-});
+for (const button of languageButtons) {
+  button.addEventListener('click', () => {
+    if (button.lang === document.documentElement.lang) return;
+    const language = button.lang === 'zh-Hans' ? 'zh' : 'en';
+    const url = new URL(window.location.href);
+    url.searchParams.set('lang', language);
+    try {
+      history.replaceState(null, '', url);
+    } catch {
+      window.location.replace(url);
+      return;
+    }
+    applyLanguage(language);
+  });
+}
 
 window.addEventListener('pageshow', restoreLanguage);
 restoreLanguage();
